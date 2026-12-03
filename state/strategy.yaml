@@ -1,0 +1,12 @@
+version: "01"
+entry:
+  indicator: rsi
+  threshold: 30
+  direction: long
+stop_loss_pct: 2.0
+position_size_r: 0.5
+rsi_period: 14
+exit_rsi: 50
+initial_usdt: 1000.0
+fee_pct_per_side: 0.10
+slippage_pct_per_side: 0.05
